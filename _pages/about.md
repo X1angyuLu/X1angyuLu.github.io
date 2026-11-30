@@ -94,7 +94,7 @@ Technical Report.
 <img src='/_pages/data/figures/AlphaDiana.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-AlphaDiana: A System for Evaluating Reasoning Agents.  
+AlphaDiana: A Measurement System for Agents in Verifiable Reasoning Tasks.  
 Zhanke Zhou\*, Zongze Li\*, Weikai Huang\*, Xuan Li\*, Chentao Cao\*, Xiao Feng, **Xiangyu Lu**,  
 Jinbo Hu, Menghan Lu, Yi Xie, Nico Pelleriti, Shiyang Liu, Max Zimmer, Brando Miranda,  
 Jiangchao Yao, Bo Liu, Sanmi Koyejo, Sebastian Pokutta, Bo Han✉️  
