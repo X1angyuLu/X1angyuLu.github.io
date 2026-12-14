@@ -20,6 +20,7 @@ I am always open to collaborations and new ideas. Feel free to [email me](mailto
 
 # 📣 News
 
+- *2026.12*, We introduced **[AlphaHebe](https://alphahebe.org/)**, a system for improving models and harnesses through measurements.
 - *2026.09*, **[TACA](#taca)** was accepted to **NeurIPS 2026**. See you in Sydney!
 - *2026.09*, I began my PhD journey at **Hong Kong Baptist University**.
 - *2026.05*, **[CoDaPO](https://arxiv.org/abs/2606.07950)** was accepted to **ICML 2026**. See you in Seoul!
