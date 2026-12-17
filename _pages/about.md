@@ -20,7 +20,7 @@ I am always open to collaborations and new ideas. Feel free to [email me](mailto
 
 # 📣 News
 
-- *2026.12*, **[SysLoopBench](https://openreview.net/pdf?id=IqTzoj7ueZ)** and **[AlphaDiana](https://alphadiana.org/)** were accepted to **ICLR 2027**.
+- *2026.12*, **[SysLoopBench](https://openreview.net/pdf?id=IqTzoj7ueZ)** and **[AlphaDiana](https://alphadiana.org/)** were accepted to **ICLR 2027**. See you in California!
 - *2026.11*, We introduced **[AlphaHebe](https://alphahebe.org/)**, a system for agent improvement.
 - *2026.09*, **[TACA](https://arxiv.org/abs/2611.11330)** was accepted to **NeurIPS 2026**. See you in Sydney!
 - *2026.09*, I began my PhD journey at **Hong Kong Baptist University**.
@@ -35,6 +35,21 @@ I am always open to collaborations and new ideas. Feel free to [email me](mailto
 
 # 📝 Selected Publications
 \* Co-first author, ✉️ Corresponding author.
+
+<!-- SysLoopBench -->
+<div class='paper-box'><div class='paper-box-image'><div>
+<img src='/_pages/data/figures/SysLoopBench.png' alt="SysLoopBench examples of mesh simplification, RNA structure prediction, and power-grid restoration" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+SysLoopBench: Evaluating Long-Horizon System Evolution by Autonomous Agents.  
+**Xiangyu Lu**, Xuan Li, Zhanke Zhou, Weikai Huang, Jinbo Hu, Zongze Li, Shiyang Liu,  
+Tangyu Jiang, Ning Li, Haitian Wei, Jiangchao Yao, Minghui Wu, Bo Han  
+ICLR 2027.
+[[paper]](https://openreview.net/pdf?id=IqTzoj7ueZ)
+
+</div>
+</div>
+
 
 <span class='anchor' id='taca'></span>
 
@@ -78,7 +93,7 @@ AlphaDiana: A Measurement System for Agents in Verifiable Reasoning Tasks.
 Zhanke Zhou\*, Zongze Li\*, Weikai Huang\*, Xuan Li\*, Chentao Cao\*, Xiao Feng, **Xiangyu Lu**,  
 Jinbo Hu, Menghan Lu, Yi Xie, Nico Pelleriti, Shiyang Liu, Max Zimmer, Brando Miranda,  
 Jiangchao Yao, Bo Liu, Sanmi Koyejo, Sebastian Pokutta, Bo Han✉️  
-Technical Report.
+ICLR 2027.
 [[paper]](https://arxiv.org/abs/2610.20675)
 [[code]](https://github.com/tmlr-group/AlphaDiana)
 [[website]](https://alphadiana.org/)
