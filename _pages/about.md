@@ -43,7 +43,7 @@ I am always open to collaborations and new ideas. Feel free to [email me](mailto
 
 SysLoopBench: Evaluating Long-Horizon System Evolution by Autonomous Agents.  
 **Xiangyu Lu**, Xuan Li, Zhanke Zhou, Weikai Huang, Jinbo Hu, Zongze Li, Shiyang Liu,  
-Tangyu Jiang, Ning Li, Haitian Wei, Jiangchao Yao, Minghui Wu, Bo Han  
+Tangyu Jiang, Ning Li, Haitian Wei, Jiangchao Yao, Minghui Wu, Bo Han✉️  
 ICLR 2027.
 [[paper]](https://openreview.net/pdf?id=IqTzoj7ueZ)
 
