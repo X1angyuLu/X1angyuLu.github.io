@@ -20,7 +20,7 @@ I am always open to collaborations and new ideas. Feel free to [email me](mailto
 
 # 📣 News
 
-- *2026.12*, **[SysLoopBench](https://openreview.net/pdf?id=IqTzoj7ueZ)** and **[AlphaDiana](https://alphadiana.org/)** were accepted to **ICLR 2027**. See you in California!
+- *2026.12*, **[SysLoopBench](https://openreview.net/pdf?id=IqTzoj7ueZ)** and **[AlphaDiana](https://alphadiana.org/)** were accepted to **ICLR 2027**. See you in San Francisco!
 - *2026.11*, We introduced **[AlphaHebe](https://alphahebe.org/)**, a system for agent improvement.
 - *2026.09*, **[TACA](https://arxiv.org/abs/2611.11330)** was accepted to **NeurIPS 2026**. See you in Sydney!
 - *2026.09*, I began my PhD journey at **Hong Kong Baptist University**.
